@@ -1,0 +1,24 @@
+{
+  "Entrance": {
+    "Canteen": 4,
+    "Library": 6
+  },
+  "Canteen": {
+    "Entrance": 4,
+    "Library": 3,
+    "Lab": 5
+  },
+  "Library": {
+    "Entrance": 6,
+    "Canteen": 3,
+    "Lab": 4
+  },
+  "Lab": {
+    "Library": 4,
+    "Canteen": 5,
+    "Classroom": 3
+  },
+  "Classroom": {
+    "Lab": 3
+  }
+}
